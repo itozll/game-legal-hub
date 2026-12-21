@@ -310,6 +310,12 @@
     {
       "id": "dustwake",
       "name": "Dustwake",
+      "localized_names": {
+        "zh-CN": "荒原突围",
+        "zh-Hant": "荒野突圍",
+        "en": "Dustwake",
+        "ru": "Сквозь пустошь"
+      },
       "locales": {
         "zh-CN": {
           "privacy-policy": {
