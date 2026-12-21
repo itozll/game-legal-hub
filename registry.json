@@ -306,6 +306,60 @@
           }
         }
       }
+    },
+    {
+      "id": "dustwake",
+      "name": "Dustwake",
+      "locales": {
+        "zh-CN": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-21",
+            "effective_date": null,
+            "path": "docs/dustwake/zh-CN/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
+        },
+        "en": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-21",
+            "effective_date": null,
+            "path": "docs/dustwake/en/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
+        },
+        "ru": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-21",
+            "effective_date": null,
+            "path": "docs/dustwake/ru/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
+        }
+      }
     }
   ]
 }
