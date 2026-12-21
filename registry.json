@@ -358,6 +358,22 @@
             "effective_date": null,
             "path": null
           }
+        },
+        "zh-Hant": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-21",
+            "effective_date": null,
+            "path": "docs/dustwake/zh-Hant/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
         }
       }
     }
