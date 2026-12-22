@@ -382,6 +382,82 @@
           }
         }
       }
+    },
+    {
+      "id": "tape-away-3d",
+      "name": "Tape Away 3D",
+      "localized_names": {
+        "zh-CN": "撕胶带 3D",
+        "zh-Hant": "撕膠帶 3D",
+        "en": "Tape Away 3D",
+        "ru": "Tape Away 3D"
+      },
+      "locales": {
+        "zh-CN": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-22",
+            "effective_date": null,
+            "path": "docs/tape-away-3d/zh-CN/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
+        },
+        "zh-Hant": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-22",
+            "effective_date": null,
+            "path": "docs/tape-away-3d/zh-Hant/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
+        },
+        "en": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-22",
+            "effective_date": null,
+            "path": "docs/tape-away-3d/en/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
+        },
+        "ru": {
+          "privacy-policy": {
+            "status": "draft",
+            "version": "1.0.0-draft",
+            "updated_date": "2026-12-22",
+            "effective_date": null,
+            "path": "docs/tape-away-3d/ru/privacy-policy.md"
+          },
+          "terms-of-service": {
+            "status": "missing",
+            "version": null,
+            "updated_date": null,
+            "effective_date": null,
+            "path": null
+          }
+        }
+      }
     }
   ]
 }
