@@ -1,13 +1,8 @@
 # Ring Titan Privacy Policy
 
-Status: Draft for publication (not an effective policy)
-Version: 1.0.0-draft
-Updated: 2026-10-14
-Effective date: To be confirmed before publication
+## 1 Scope
 
-## 1 Scope and contact
-
-This policy describes information handling by the current Ring Titan game and its policy website. The operator's identity and privacy contact email must be confirmed and inserted before publication; another game's operator details have not been assumed. See the [publication checklist](../README.md).
+This policy describes information handling by the current Ring Titan game and its policy website.
 
 The game may run in a browser or host application. The host's own accounts, permissions and processing are governed by its policies. This policy describes the game's processing and does not replace host policies.
 
@@ -34,15 +29,15 @@ If you contact the operator, it uses the contact information and issue details y
 
 ## 4 Third-party runtimes and future features
 
-Ring Titan currently has not integrated OpenPaaS advertising interfaces. Its advertising design document describes plans, not active advertising or current advertising data processing.
+Ring Titan currently has not integrated OpenPaaS advertising interfaces.
 
-The actual host or distribution platform may independently process account, device or network information. Before publication, verify the target host, its policy links, data categories, purposes, retention, processing locations and user controls. Unverified third-party behavior must not be described as game behavior, and third-party data must not be promised to remain local.
+The actual host or distribution platform may independently process account, device or network information. Third-party data may be processed outside your device.
 
 Before introducing advertising, cloud saves, payments or analytics, update this policy, provide required notices and obtain valid consent where required by applicable law. Watching rewarded advertising must not be treated as consent to personalized advertising or tracking.
 
 ## 5 Requests and minors
 
-Rights available under applicable law, including access, copies, correction, deletion, withdrawal of consent and complaints, can be requested using the privacy contact stated in the published version. The operator cannot remotely inspect or delete saves existing only on your device and not supplied to it, but can explain local controls. Requests concerning a host's independent processing can also be addressed to that host.
+Rights available under applicable law, including access, copies, correction, deletion, withdrawal of consent and complaints, can be requested using the privacy contact. The operator cannot remotely inspect or delete saves existing only on your device and not supplied to it, but can explain local controls. Requests concerning a host's independent processing can also be addressed to that host.
 
 Minors should follow the age requirements of their jurisdiction and host and use the game with guardian guidance. Current code has no age collection or identity verification; this does not establish that every jurisdiction's child protection requirements have been implemented. Obtain guardian consent before processing where legally required; use of the game alone is not that consent.
 
@@ -50,8 +45,8 @@ Minors should follow the age requirements of their jurisdiction and host and use
 
 This repository provides static policies and the legacy Meow Garden language selection script. It includes no analytics scripts, advertising SDKs, tracking pixels, external fonts or reading-tracking cookies. Visiting a policy page does not read game saves.
 
-If hosted on GitHub Pages, GitHub logs and stores visitor IP addresses for security purposes. GitHub is responsible for that processing. See [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Confirm hosting configuration before publication. Third-party storage locations, retention and international processing depend on their policies and actual services.
+If hosted on GitHub Pages, GitHub logs and stores visitor IP addresses for security purposes. GitHub is responsible for that processing. See [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Third-party storage locations, retention and international processing depend on their policies and actual services.
 
 ## 7 Security and updates
 
-The operator takes reasonable security measures appropriate to its processing. Device and host security also affect local saves. Update the version and date when features or processing change. Continued use does not replace legally required consent. Chinese and English versions should remain consistent; translation differences do not limit rights under applicable law.
+The operator takes reasonable security measures appropriate to its processing. Device and host security also affect local saves. The operator should update this policy when features or processing change. Continued use does not replace legally required consent. Translation differences do not limit rights under applicable law.

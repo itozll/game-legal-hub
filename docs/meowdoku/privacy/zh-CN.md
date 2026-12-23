@@ -1,9 +1,5 @@
 # Meow Garden 隐私保护指引
 
-更新日期：2026年10月7日
-
-生效日期：2026年10月7日
-
 ## 1 适用范围与开发者
 
 本指引说明 Meow Garden 游戏中的信息处理，以及你访问本隐私协议网站时涉及的第三方服务。我们是 Meow Garden 的开发者，开发者名称：gaoguodong；隐私联系邮箱：joiky@163.com。
@@ -68,7 +64,7 @@
 
 本协议静态网页未加入分析脚本、广告 SDK、追踪像素、外部字体或用于记录阅读行为的 Cookie；访问本协议网页不会启动游戏广告或读取游戏存档。通用入口仅在浏览器内使用网址传入的语言或浏览器语言设置，选择对应的协议页面；不保存语言偏好，也不将其发送至开发者服务器。
 
-网站使用 GitHub Pages 托管。GitHub 说明，访问 GitHub Pages 网站时会出于安全目的记录并保存访问者的 IP 地址。此类托管处理由 GitHub 负责，详见 [GitHub Pages 数据收集说明](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) 和 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)。
+网站使用 GitHub Pages 托管。GitHub 说明，访问 GitHub Pages 网站时会出于安全目的记录并保存访问者的 IP 地址。此类托管处理由 GitHub 负责，详见 GitHub Pages 数据收集说明 和 GitHub 隐私声明。
 
 点击外部链接后，你的访问将受相应网站的隐私政策约束。
 

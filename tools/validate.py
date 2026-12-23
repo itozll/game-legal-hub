@@ -6,6 +6,7 @@ Use it immediately after migration to verify the original Git snapshot.
 """
 import argparse
 import datetime as dt
+from html import unescape
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -55,6 +56,47 @@ class Links(HTMLParser):
         self.targets.extend(value for key, value in attrs if key in ('href', 'src') and value)
 
 
+def validate_privacy(path, text, targets):
+    locale = path.stem if path.parent.name == 'privacy' else path.parent.name
+    if path.suffix == '.html':
+        check(not re.search(r'<(?:nav|aside|header|footer)\b|\bhreflang\s*=', text, re.I),
+              f'Navigation or publishing notes in {path}')
+        check(re.search(r'</h1>\s*<h2\b', text, re.I), f'Unexpected privacy preamble: {path}')
+    else:
+        check(not re.search(r'<(?:a|nav|link)\b|\bhreflang\s*=', text, re.I),
+              f'Embedded navigation in {path}')
+        check(re.match(r'# [^\n]+\n\s*## ', text), f'Unexpected privacy preamble: {path}')
+    lines = re.sub(r'<[^>]+>', '\n', text) if path.suffix == '.html' else text
+    check(not re.search(r'-draft\b|^\s*(?:状态|狀態|版本|更新日期|生效日期|status|version|'
+                        r'last updated|updated|effective date|estado|versión|última actualización|fecha de entrada en vigor|'
+                        r'статус|версия|дата обновления|последнее обновление|дата вступления в силу|'
+                        r'الحالة|الإصدار|تاريخ التحديث|تاريخ السريان|最終更新日|施行日|최종 업데이트|시행일|'
+                        r'última atualização|data de vigência)\s*[:：]', lines, re.I | re.M),
+          f'Publishing metadata in {path}')
+    for target in targets:
+        url = urlsplit(target)
+        language = re.match(r'/(en|ru|ar|es|pt|ja|ko|zh(?:-CN|-Hans|-Hant)?)(?:/|$)', unquote(url.path), re.I)
+        check(not language or language[1].lower() == locale.lower(), f'Foreign language link in {path}')
+        check(url.scheme in ('https', 'mailto', 'tel') or target in ('style.css', '#content'),
+              f'Unexpected privacy link: {path}: {target}')
+        check(not re.search(r'(?:privacy-policy\.(?:html|md)|/privacy/[^/]+\.html|[?&]lang=)', target, re.I),
+              f'Language link in {path}')
+
+
+def check_privacy_page(path, markdown):
+    page = path.with_suffix('.html')
+    if path.parents[1].name == 'meowdoku':
+        page = path.parents[1] / 'privacy' / (path.parent.name + '.html')
+    check(page.is_file(), f'Missing privacy page: {page}')
+    body = re.search(r'<body\b[^>]*>(.*?)</body>', page.read_text(encoding='utf-8'), re.I | re.S)
+    check(body, f'Missing page body: {page}')
+    visible = re.sub(r'</?a\b[^>]*>', '', body[1], flags=re.I)
+    visible = unescape(re.sub(r'<[^>]+>', ' ', visible))
+    source = re.sub(r'^(?:#{1,2}|-) ', '', markdown, flags=re.M)
+    source = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', source)
+    check(visible.split() == source.split(), f'Privacy page differs from Markdown: {page}')
+
+
 def validate():
     registry = json.loads((ROOT / 'registry.json').read_text(encoding='utf-8'))
     check(registry['schema_version'] == 1, 'Unsupported schema version')
@@ -93,21 +135,25 @@ def validate():
                 date(policy['updated_date'], label)
                 if status == 'published':
                     date(policy['effective_date'], label)
-                    effective = dt.date.fromisoformat(policy['effective_date'])
-                    en_date = f'{effective.strftime("%B")} {effective.day}, {effective.year}'
-                    zh_date = f'{effective.year}年{effective.month}月{effective.day}日'
-                    ko_date = f'{effective.year}년 {effective.month}월 {effective.day}일'
-                    es_months = ('enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre')
-                    pt_months = ('janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro')
-                    ru_months = ('января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря')
-                    ru_date = f'{effective.day} {ru_months[effective.month-1]} {effective.year} года'
-                    romance_dates = tuple(f'{effective.day} de {months[effective.month-1]} de {effective.year}' for months in (es_months,pt_months))
-                    check(any(value in text for value in (policy['effective_date'], en_date, zh_date, ko_date, ru_date, *romance_dates)), f'Effective date absent from text: {label}')
+                    if kind == 'terms-of-service':
+                        effective = dt.date.fromisoformat(policy['effective_date'])
+                        en_date = f'{effective.strftime("%B")} {effective.day}, {effective.year}'
+                        zh_date = f'{effective.year}年{effective.month}月{effective.day}日'
+                        ko_date = f'{effective.year}년 {effective.month}월 {effective.day}일'
+                        es_months = ('enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre')
+                        pt_months = ('janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro')
+                        ru_months = ('января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря')
+                        ru_date = f'{effective.day} {ru_months[effective.month-1]} {effective.year} года'
+                        romance_dates = tuple(f'{effective.day} de {months[effective.month-1]} de {effective.year}' for months in (es_months,pt_months))
+                        check(any(value in text for value in (policy['effective_date'], en_date, zh_date, ko_date, ru_date, *romance_dates)), f'Effective date absent from text: {label}')
                 else:
                     check(policy['effective_date'] is None, f'Draft has effective date: {label}')
-                    check(policy['version'] in text, f'Draft version mismatch: {label}')
-                    check(policy['updated_date'] in text, f'Draft date mismatch: {label}')
-                    check(locale in DRAFT_NOTICES and DRAFT_NOTICES[locale] in text, f'Draft notice absent: {label}')
+                    if kind == 'terms-of-service':
+                        check(policy['version'] in text, f'Draft version mismatch: {label}')
+                        check(policy['updated_date'] in text, f'Draft date mismatch: {label}')
+                        check(locale in DRAFT_NOTICES and DRAFT_NOTICES[locale] in text, f'Draft notice absent: {label}')
+                if kind == 'privacy-policy':
+                    check_privacy_page(path, text)
                 count += 1
         for alias, target in game.get('language_aliases', {}).items():
             check(alias in game['locales'] and target in game['locales'], f'Invalid language alias: {game_id}')
@@ -132,6 +178,10 @@ def validate():
             targets = parser.targets
         else:
             targets = re.findall(r'\[[^\]]*\]\(([^)]+)\)', text)
+        if path.stem == 'privacy-policy' or (
+            path.parent == ROOT / 'docs/meowdoku/privacy' and path.stem not in ('index', 'README')
+        ):
+            validate_privacy(path, text, targets)
         for target in targets:
             url = urlsplit(target)
             if url.scheme or url.netloc or not url.path:
@@ -155,7 +205,7 @@ def validate_migration(source):
                 check(original == inside(ROOT / target).read_bytes(), f'Migration differs: {target}')
         return len(manifest['files'])
     check((source / 'privacy').is_dir(), f'Invalid migration source: {source}')
-    # Original text remains unchanged; generated HTML now includes the added Russian locale.
+    # This optional check only applies to an unmodified migration snapshot.
     originals = [path for path in (source / 'privacy').glob('*.md') if path.stem != 'README']
     for path in originals:
         canonical = ROOT / 'docs/meowdoku' / path.stem / 'privacy-policy.md'

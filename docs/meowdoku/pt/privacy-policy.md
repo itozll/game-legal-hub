@@ -1,9 +1,5 @@
 # Política de Privacidade do Meow Garden
 
-Última atualização: 7 de outubro de 2026
-
-Data de vigência: 7 de outubro de 2026
-
 ## 1 Âmbito e desenvolvedor
 
 Esta política explica o tratamento de informações no Meow Garden e os serviços de terceiros envolvidos quando você visita este site de privacidade. Somos o desenvolvedor do Meow Garden. Nome do desenvolvedor: gaoguodong. E-mail para assuntos de privacidade: joiky@163.com.
@@ -68,7 +64,7 @@ Quando a legislação aplicável exigir consentimento dos pais ou responsáveis,
 
 Este site estático não inclui scripts de análise, SDKs publicitários, pixels de rastreamento, fontes externas ou cookies para registrar a leitura. Visitá-lo não inicia anúncios do jogo nem lê partidas salvas. A entrada comum usa, apenas dentro do navegador, o idioma informado na URL ou as configurações de idioma do navegador para escolher a página correspondente. Não salva preferências de idioma nem as envia aos servidores do desenvolvedor.
 
-O site é hospedado no GitHub Pages. O GitHub informa que registra e armazena os endereços IP de visitantes do GitHub Pages por motivos de segurança. O GitHub é responsável por esse tratamento de hospedagem. Consulte a [coleta de dados do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) e a [Declaração de Privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+O site é hospedado no GitHub Pages. O GitHub informa que registra e armazena os endereços IP de visitantes do GitHub Pages por motivos de segurança. O GitHub é responsável por esse tratamento de hospedagem. Consulte a coleta de dados do GitHub Pages e a Declaração de Privacidade do GitHub.
 
 Se você abrir um link externo, a visita estará sujeita à política de privacidade daquele site.
 

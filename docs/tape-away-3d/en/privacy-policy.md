@@ -1,10 +1,8 @@
 # Tape Away 3D · Privacy Policy
 
-Status: Draft — not yet effective · 1.0.0-draft · 2026-12-22
-
 ## Scope
 
-This draft describes the current single-player version of Tape Away 3D. The operator, release regions, host platform’s data practices and effective date remain to be confirmed. This notice covers the game’s own features.
+This policy describes the current single-player version of Tape Away 3D. This notice covers the game’s own features.
 
 ## What the game stores on your device
 
@@ -22,10 +20,10 @@ You can play the current single-player version without an account. The game code
 
 ## Support and privacy requests
 
-Use the contact details below to ask about, correct or delete information you have sent to support. Support uses your contact details and the information you choose to share to handle your request. Please omit passwords, verification codes and unrelated personal details. Guardians may contact us for a minor. Retention periods and procedures for support records will be confirmed before publication.
+Use the contact details below to ask about, correct or delete information you have sent to support. Support uses your contact details and the information you choose to share to handle your request. Please omit passwords, verification codes and unrelated personal details. Guardians may contact us for a minor.
 
 lyzzmo@gmail.com · 18510162902
 
 ## Updates
 
-We will review and update this notice before enabling new data processing features. The final version will identify the operator and effective date.
+We will review and update this notice before enabling new data processing features.

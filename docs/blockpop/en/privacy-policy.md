@@ -1,15 +1,10 @@
 # BlockPop Privacy Policy
 
-Status: Draft for publication (not yet effective)
-Version: 1.0.0-draft
-Updated: 2026-10-28
-Effective date: To be confirmed before publication
+## 1. Scope
 
-## 1. Scope and operator
+This policy describes information handling by the current BlockPop classic game and its privacy pages.
 
-This draft describes information handling by the current BlockPop classic game and its privacy pages. The operator's legal identity, privacy contact email and intended release regions have not been supplied and must be confirmed before publication. A repository account name is not treated as the operator's identity. This is not an effective policy.
-
-The game may run in a browser or host application. The host controls its own accounts, permissions and processing; its privacy policy also applies to those activities. The four language versions should remain consistent, and translation differences do not restrict rights under applicable law.
+The game may run in a browser or host application. The host controls its own accounts, permissions and processing; its privacy policy also applies to those activities. Translation differences do not restrict rights under applicable law.
 
 ## 2. Information used and purposes
 
@@ -25,22 +20,20 @@ Saves and preferences remain on the device or in local storage supplied by its r
 
 Players can change sound settings and remove local records using browser site-data controls or a host's game-data removal feature. Deletion may permanently remove the current game and best score. The operator cannot remotely access or delete saves that exist only locally and have not been supplied to it. Local storage is not anonymization or encryption; people with device or host-storage access may see these records.
 
-The operator should apply safeguards appropriate to its actual processing and confirm retention, processing grounds and rights procedures before publication. No system can be promised absolute security.
+The operator should apply safeguards appropriate to its actual processing. No system can be promised absolute security.
 
 ## 4. Hosts, network requests and policy pages
 
-Loading the game, audio, images or policy pages sends the network requests needed to deliver that content to its actual hosting service. Optional remote computation-module downloading is currently disabled; enabling it requires checking its source and logging. Resource downloading is not uploading game saves. Hosts and hosting providers may independently process account, device or network information. Their actual categories, purposes, retention, locations and international processing must be verified before release; third-party data is not promised to stay local.
+Loading the game, audio, images or policy pages sends the network requests needed to deliver that content to its actual hosting service. Optional remote computation-module downloading is currently disabled. Resource downloading is not uploading game saves. Hosts and hosting providers may independently process account, device or network information. Third-party data may be processed outside your device.
 
 These four policy reading pages are static, contain no advertising, analytics scripts, tracking pixels or external fonts, and do not read game saves. If hosted on GitHub Pages, GitHub logs and stores visitor IP addresses for security. See [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## 5. Requests, minors and future features
 
-The published policy must provide a working privacy contact. Players may request access, correction, deletion or other rights available under applicable law and contact hosts about their independent processing. Specific rights and processing grounds must be confirmed for the actual release regions. If players contact the operator, it should use the contact details and issue content only as needed for the request and as permitted by law, without requesting unrelated identity documents or complete saves.
+Players may request access, correction, deletion or other rights available under applicable law and contact hosts about their independent processing. If players contact the operator, it should use the contact details and issue content only as needed for the request and as permitted by law, without requesting unrelated identity documents or complete saves.
 
 Minors should follow local and host age requirements with guardian guidance where needed. The current implementation has no age collection or identity verification; this does not establish that every region's child-protection procedures are complete. Required guardian-consent procedures must precede the relevant processing; starting the game is not that consent.
 
-Before adding advertising, accounts, payments, cloud saves or analytics, update this policy, verify recipients and processing, and provide notices and consent arrangements required by applicable law.
+## 6. Policy updates
 
-## 6. Updates and publication
-
-Material changes to features or processing require consistent updates to the version, date and four language texts, with notice where required. Before the policy becomes effective, confirm the operator, contact, release regions, actual hosts and hosting services, retention and deletion arrangements, and the real effective date. See the [publication checklist](../publication-notes.html).
+Before adding advertising, accounts, payments, cloud saves or analytics, the operator should update this policy, notify players and obtain consent as required by applicable law. Players should be notified of material changes to features or processing as required.

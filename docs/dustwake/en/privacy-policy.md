@@ -1,10 +1,5 @@
 # Dustwake Privacy Policy
 
-Status: Draft for publication (not yet effective)
-Version: 1.0.0-draft
-Updated: 2026-12-21
-Effective date: To be confirmed
-
 ## How the game uses information
 
 This policy covers the current single-player version of Dustwake. The game uses your system language, screen dimensions and safe area to select a language, arrange controls and respond to input. It requires no game account and does not upload saves to a game server. This version has no live advertising, payment or third-party analytics integrations.

@@ -1,9 +1,5 @@
 # Meow Garden 개인정보 처리방침
 
-최종 업데이트: 2026년 10월 7일
-
-시행일: 2026년 10월 7일
-
 ## 1 적용 범위와 개발자
 
 이 방침은 Meow Garden 게임의 정보 처리와 이 개인정보 처리방침 웹사이트를 방문할 때 관련되는 제3자 서비스를 설명합니다. 저희는 Meow Garden의 개발자입니다. 개발자 이름: gaoguodong. 개인정보 문의 이메일: joiky@163.com.
@@ -68,7 +64,7 @@
 
 이 정적 웹사이트에는 분석 스크립트, 광고 SDK, 추적 픽셀, 외부 글꼴 또는 읽기 활동 기록용 쿠키를 추가하지 않았습니다. 방문해도 게임 광고가 시작되거나 게임 저장 데이터를 읽지 않습니다. 공통 진입 페이지는 브라우저 내에서 URL에 전달된 언어 또는 브라우저 언어 설정만 사용하여 해당 언어의 방침 페이지를 선택합니다. 언어 기본 설정을 저장하거나 개발자 서버로 전송하지 않습니다.
 
-웹사이트는 GitHub Pages에서 호스팅됩니다. GitHub는 보안 목적으로 GitHub Pages 방문자의 IP 주소를 기록하고 저장한다고 설명합니다. 이 호스팅 처리는 GitHub가 담당합니다. [GitHub Pages 데이터 수집 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) 및 [GitHub 개인정보 보호 성명](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)을 참고하세요.
+웹사이트는 GitHub Pages에서 호스팅됩니다. GitHub는 보안 목적으로 GitHub Pages 방문자의 IP 주소를 기록하고 저장한다고 설명합니다. 이 호스팅 처리는 GitHub가 담당합니다. GitHub Pages 데이터 수집 안내 및 GitHub 개인정보 보호 성명을 참고하세요.
 
 외부 링크를 열면 해당 웹사이트의 개인정보 처리방침이 적용됩니다.
 

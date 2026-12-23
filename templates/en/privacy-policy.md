@@ -1,9 +1,4 @@
-# {{Game name}} Privacy Policy Template
-
-Status: Template; do not publish unchanged
-Version: {{Version}}
-Updated: {{Revision date}}
-Effective date: {{Effective date}}
+# {{Game name}} Privacy Policy
 
 ## Operator and contact
 

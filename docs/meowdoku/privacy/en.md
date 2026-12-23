@@ -1,9 +1,5 @@
 # Meow Garden Privacy Policy
 
-Last updated: October 7, 2026
-
-Effective date: October 7, 2026
-
 ## 1 Scope and developer
 
 This policy explains information handling in Meow Garden and third-party services involved when you visit this privacy policy website. We are the developer of Meow Garden. Developer name: gaoguodong. Privacy contact email: joiky@163.com.
