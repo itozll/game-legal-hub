@@ -47,15 +47,9 @@ def markdown(text):
     return '\n'.join(output)
 
 
-def language_links(prefix='', current=None):
-    return ''.join(
-        f'<a href="{prefix}{code}.html" lang="{code}" hreflang="{code}"'
-        + (' aria-current="page"' if code == current else '')
-        + f'>{name}</a>' for code, name, *_ in LOCALES
-    )
-
-
 def page(lang, title, content, navigation, stylesheet, skip, head=''):
+    header = f'<a class="skip" href="#content">{skip}</a>\n<header><span class="brand">Meow Garden</span>{navigation}</header>' if navigation else ''
+    footer = '<footer>Meow Garden · Privacy</footer>' if navigation else ''
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -67,10 +61,9 @@ def page(lang, title, content, navigation, stylesheet, skip, head=''):
 {head}
 </head>
 <body>
-<a class="skip" href="#content">{skip}</a>
-<header><span class="brand">Meow Garden</span>{navigation}</header>
+{header}
 <main id="content">{content}</main>
-<footer>Meow Garden · Privacy</footer>
+{footer}
 </body>
 </html>
 '''
@@ -83,9 +76,7 @@ def build():
         (POLICY / f'{code}.md').write_bytes(canonical.read_bytes())
         if code == 'zh-Hans':
             (SITE / 'zh-Hans/privacy-policy.md').write_bytes(canonical.read_bytes())
-        navigation = f'<div class="navigation"><a href="index.html?select=1">{home_label}</a><details class="language-menu"><summary>{language_label} · {name}</summary><nav aria-label="{language_label}">{language_links(current=code)}</nav></details></div>'
-        head = ''.join(f'<link rel="alternate" hreflang="{other}" href="{other}.html">' for other, *_ in LOCALES)
-        rendered = page(code, title, markdown(source), navigation, 'style.css', skip, head)
+        rendered = page(code, title, markdown(source), '', 'style.css', '')
         (POLICY / f'{code}.html').write_text(rendered, encoding='utf-8', newline='\n')
         if code == 'zh-Hans':
             # Preserve links delivered before the canonical game locale was used.

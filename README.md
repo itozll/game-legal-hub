@@ -63,7 +63,7 @@ game-legal-hub/
 
 registry.json 的 schema_version 为 1。games 记录稳定游戏 id、展示名称、来源版本及 locales；每种语言有 privacy-policy、terms-of-service 两项，记录 status、version、updated_date、effective_date 和相对 path。
 
-- published：协议正文已有生效日期；Meow Garden 保留旧协议状态，不代表新站点已上线。
+- published：登记表已有生效日期；Meow Garden 保留旧协议状态，不代表新站点已上线。
 - draft：待发布草案，effective_date 必须为 null，不能作为已生效协议展示。
 - missing：未提供该协议，路径、版本及日期均为 null。
 - zh-Hans 是 Meow Garden 简体中文兼容别名；两份规范文本必须一致。
@@ -93,7 +93,7 @@ python -X utf8 tools/validate.py --migration-source ../meowdoku-cocos
 - Meow Garden：https://itozll.github.io/game-legal-hub/meowdoku/
 - 英文隐私网页：https://itozll.github.io/game-legal-hub/meowdoku/privacy/en.html
 
-原 ?lang= 和 ?select=1 行为仍保留。Ring Titan 已提供由 Markdown 草案生成的中英文 HTML 阅读页，入口为 https://itozll.github.io/game-legal-hub/ring-titan/ 。网页保留草案状态，未改生效日期；修改规范文本时须同步对应 HTML。协议阅读页仅显示协议标题与正文，不添加顶部导航、语言切换或品牌页脚。
+原 ?lang= 和 ?select=1 行为仍保留。Ring Titan 已提供由 Markdown 草案生成的中英文 HTML 阅读页，入口为 https://itozll.github.io/game-legal-hub/ring-titan/ 。草案状态和日期保留在登记表中；修改规范文本时须同步对应 HTML。隐私政策阅读页及 Markdown 仅显示本语言标题和正文，不添加其他语言链接、导航、品牌页脚、发布说明、状态、版本、更新日期或生效日期。语言选择放在独立入口页。所有修改在 main 上验证后直接提交。
 
 旧 https://itozll.github.io/meowdoku-legal/ 及 /privacy/ 链接保留；未删除旧仓库、未修改旧站点或游戏内协议链接。新站点确认可访问后再单独切换入口。
 
